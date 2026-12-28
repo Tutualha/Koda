@@ -1,3 +1,7 @@
+
+<p align="center">
+  <img src="docs/logo.png" alt="Logo do Koda" width="220">
+</p>
 # Koda
 
 Plataforma colaborativa de gestão de tarefas em estilo **Kanban**, com revisão de trechos de código. Equipes organizam sprints, movem cards em tempo real e comentam em linhas específicas do código.
