@@ -152,13 +152,3 @@ pnpm test:e2e
 ```
 
 A cada Pull Request, o GitHub Actions executa lint, checagem de tipos, testes e build. O merge na `main` só é liberado com tudo aprovado (via proteção de branch). O deploy automático entra em uma etapa posterior.
-
-## Roadmap
-
-- [ ] **1. Base:** monorepo, Docker, banco e CI
-- [ ] **2. Acesso:** login com GitHub e permissões
-- [ ] **3. Kanban:** quadros, colunas, cards e drag and drop
-- [ ] **4. Tempo real:** WebSockets e conflitos
-- [ ] **5. Histórico e sprints**
-- [ ] **6. Code review:** trechos e comentários por linha
-- [ ] **7. Entrega:** testes ponta a ponta e deploy
